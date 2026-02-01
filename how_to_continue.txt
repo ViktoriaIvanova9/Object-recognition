@@ -1,0 +1,8 @@
+Next steps:
+
+- sample data and create experiments
+- integrate with DeepSORT
+- train CNN
+- use F1 score
+- integrate 1-2 mode YOLOs
+- model comparison tables
